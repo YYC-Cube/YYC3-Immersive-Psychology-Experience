@@ -1,0 +1,10 @@
+{
+  "description": "An immersive interactive presentation for psychology students and audiences exploring research on emotional intelligence and self-concept among young adults.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
