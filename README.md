@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-70%25-green)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 沉浸式心理学研究提案体验——以滚动叙事 + 交互选择呈现「年轻人情绪智力与自我概念关系」研究提案，含 Canvas 粒子动画、里程碑研究与测量工具展示，基于 React 19 + Vite 8（Figma Make 导出工程，原作 Farahin Khatik · M.A. Psychology），由 **YYC³ Team** · YYC³ (YanYuCloudCube™) 开发维护。
 
