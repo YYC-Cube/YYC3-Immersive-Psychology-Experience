@@ -4,7 +4,18 @@
   "version": "1.0.0",
   "type": "module",
   "packageManager": "pnpm@10.27.0",
-  "keywords": ["yyc3-immersive-psychology-experience", "ai-family", "coverage-gated", "experience", "immersive", "interactive", "psychology", "typescript", "yanyucloudcube", "yyc3"],
+  "keywords": [
+    "yyc3-immersive-psychology-experience",
+    "ai-family",
+    "coverage-gated",
+    "experience",
+    "immersive",
+    "interactive",
+    "psychology",
+    "typescript",
+    "yanyucloudcube",
+    "yyc3"
+  ],
   "scripts": {
     "test": "vitest run",
     "dev": "vite",
@@ -15,6 +26,7 @@
     "coverage:badge": "node scripts/update-coverage-badge.mjs"
   },
   "dependencies": {
+    "@yyc3/i18n-core": "3.6.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },

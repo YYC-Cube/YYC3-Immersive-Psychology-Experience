@@ -1,10 +1,15 @@
 {
-  "description": "An immersive interactive presentation for psychology students and audiences exploring research on emotional intelligence and self-concept among young adults.",
+  "description": "面向心理学学生与公众的沉浸式交互研究提案体验。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ 沉浸式心理学体验",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
