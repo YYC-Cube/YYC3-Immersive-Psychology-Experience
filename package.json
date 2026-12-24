@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "packageManager": "pnpm@10.27.0",
+  "keywords": ["yyc3-immersive-psychology-experience", "ai-family", "coverage-gated", "experience", "immersive", "interactive", "psychology", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "test": "vitest run",
     "dev": "vite",
